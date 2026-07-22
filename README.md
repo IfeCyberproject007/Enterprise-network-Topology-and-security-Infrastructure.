@@ -76,8 +76,13 @@ Learning by building has been one of the most rewarding ways to develop real-wor
 
 <img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/e4cd55cc-b633-4583-8cdf-4ee66a7e4937" />
 
+**Analytic rule generated Alert: Susupicious RDP Log in sessions detected**
 
-**Initially I deployed a flat network. I then redesigned the environment using VLAN segmentation to isolate management, servers, workstations and security services, implementing inter-VLAN routing through pfSense and configuring trunk ports on a Cisco managed switch.**
+<img width="1890" height="806" alt="image" src="https://github.com/user-attachments/assets/05a77176-ebb7-46f1-b191-dc1256cf3e48" />
+
+
+
+Initially I deployed a flat network. I then redesigned the environment using VLAN segmentation to isolate management, servers, workstations and security services, implementing inter-VLAN routing through pfSense and configuring trunk ports on a Cisco managed switch.
 
 **Technologies:**
 
