@@ -82,7 +82,7 @@ Learning by building has been one of the most rewarding ways to develop real-wor
 
 
 
-Initially I deployed a flat network. I then redesigned the environment using VLAN segmentation to isolate management, servers, workstations and security services, implementing inter-VLAN routing through pfSense and configuring trunk ports on a Cisco managed switch.
+**Initially I deployed a flat network. I then redesigned the environment using VLAN segmentation to isolate management, servers, workstations and security services, implementing inter-VLAN routing through pfSense and configuring trunk ports on a Cisco managed switch.**
 
 **Technologies:**
 
